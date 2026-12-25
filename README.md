@@ -1,11 +1,18 @@
 # nrf24stuff
 
-## Setup packages
-Dependencies are managed with [Poetry](https://python-poetry.org/).
+## Create virtual environment
+
 ```bash
-poetry install
-poetry run python nrf24_receiver.py
+python -m venv venv
 ```
+
+## Setup packages
+
+```bash
+. venv/bin/activate
+pip install -r requirements.txt
+```
+
 ## Linux configuration
 
 - [Github CLI](https://github.com/cli/cli/blob/trunk/docs/install_linux.md)
@@ -28,9 +35,12 @@ poetry run python nrf24_receiver.py
 `sudo apt install python3-rpi.gpio`
 
 ## Bedroom Receiver
-
-`python3 -m pip install homeassistant-mqtt-binding adafruit-circuitpython-bmp3xx adafruit-circuitpython-sgp30`
-
+Managed with Poetry (`bedroom_sensors/pyproject.toml`).
+```bash
+cd bedroom_sensors
+poetry install
+./opi_sensors.sh
+```
 ## Study AM2301
 
 `python3 -m pip install homeassistant-mqtt-binding adafruit-circuitpython-bmp3xx adafruit-circuitpython-sgp30 adafruit-circuitpython-dht`

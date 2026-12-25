@@ -1,7 +1,7 @@
 [tool.poetry]
-name = "nrf24stuff"
+name = "bedroom-sensors"
 version = "0.1.0"
-description = "NRF24 receiver and sensor scripts with MQTT/Home Assistant integration"
+description = "Bedroom sensors reader with MQTT/Home Assistant integration"
 authors = ["weather"]
 package-mode = false
 
@@ -9,7 +9,6 @@ package-mode = false
 python = "^3.11"
 paho-mqtt = "*"
 numpy = "*"
-pyrf24 = "0.4.4"
 ha-mqtt-discoverable = "*"
 adafruit-blinka = "*"
 adafruit-circuitpython-bmp3xx = "*"
