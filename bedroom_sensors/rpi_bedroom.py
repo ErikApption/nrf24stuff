@@ -53,12 +53,12 @@ if __name__ == "__main__":
 
     # Create TVOC sensor for SGP30
     tvoc_info = SensorInfo(name="Bedroom TVOC", unique_id="bedroom_sgp30_tvoc", 
-                          device_class="volatile_organic_compounds", unit_of_measurement="ppb", device=device_sgp30, state_class="measurement")
+                          device_class="volatile_organic_compounds_parts", unit_of_measurement="ppb", device=device_sgp30, state_class="measurement")
     tvoc_settings = Settings(mqtt=mqtt_settings, entity=tvoc_info)
     tvoc = Sensor(tvoc_settings)    
     # good for RPI
     #i2c = board.I2C()
-    i2c = board.I2C()
+    i2c = busio.I2C((1, 26), (1, 27))  # SCL=(1,26), SDA=(1,27) for i2c1-m4
     sgp30 = adafruit_sgp30.Adafruit_SGP30(i2c)    
 
     measurement_time = time.time()
