@@ -1,0 +1,21 @@
+[tool.poetry]
+name = "nrf24stuff"
+version = "0.1.0"
+description = "NRF24 receiver and sensor scripts with MQTT/Home Assistant integration"
+authors = ["weather"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+paho-mqtt = "*"
+numpy = "*"
+pyrf24 = "0.4.4"
+ha-mqtt-discoverable = "*"
+adafruit-blinka = "*"
+adafruit-circuitpython-bmp3xx = "*"
+adafruit-circuitpython-sgp30 = "*"
+gpiod = "*"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

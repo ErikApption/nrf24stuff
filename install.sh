@@ -1,4 +1,3 @@
 #!/bin/bash
-python3.11 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
+cd "$(dirname "${BASH_SOURCE[0]}")"
+poetry install
